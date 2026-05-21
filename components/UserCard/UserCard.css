@@ -1,0 +1,84 @@
+:host {
+  display: inline-flex;
+  background: linear-gradient(135deg, #6c63ff 0%, #00d4ff 100%);
+  border-radius: 1rem;
+  padding: 1.25rem 1.5rem;
+  flex: 1;
+  min-width: 220px;
+  box-shadow:
+    0 4px 24px rgba(108, 99, 255, 0.35),
+    inset 0 1px 0 rgba(255, 255, 255, 0.15);
+  position: relative;
+  overflow: hidden;
+}
+
+:host::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(135deg, rgba(255, 255, 255, 0.12) 0%, transparent 55%);
+  pointer-events: none;
+}
+
+.card {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  width: 100%;
+  position: relative;
+}
+
+.avatar {
+  --size: 64px;
+  width: var(--size);
+  height: var(--size);
+  border-radius: 50%;
+  object-fit: cover;
+  flex-shrink: 0;
+  border: 2px solid rgba(255, 255, 255, 0.45);
+  box-shadow: 0 0 0 4px rgba(255, 255, 255, 0.1), 0 4px 16px rgba(0, 0, 0, 0.3);
+}
+
+.info { flex: 1; }
+
+.name {
+  margin: 0;
+  font-family: Outfit, sans-serif;
+  font-size: 1.15rem;
+  font-weight: 700;
+  color: white;
+  text-shadow: 0 1px 8px rgba(0, 0, 0, 0.25);
+}
+
+.role {
+  margin: 0;
+  font-family: Outfit, sans-serif;
+  color: rgba(255, 255, 255, 0.75);
+  font-size: 0.825rem;
+  font-weight: 300;
+  letter-spacing: 0.06em;
+  margin-top: 0.15rem;
+}
+
+.btn {
+  background: rgba(255, 255, 255, 0.15);
+  border: 1px solid rgba(255, 255, 255, 0.3);
+  border-radius: 0.625rem;
+  padding: 0.5rem 1.2rem;
+  cursor: pointer;
+  font-family: Outfit, sans-serif;
+  font-weight: 600;
+  font-size: 0.85rem;
+  color: white;
+  backdrop-filter: blur(8px);
+  transition: background 0.2s, border-color 0.2s, transform 0.1s;
+  flex-shrink: 0;
+  letter-spacing: 0.03em;
+}
+
+.btn:hover {
+  background: rgba(255, 255, 255, 0.27);
+  border-color: rgba(255, 255, 255, 0.55);
+}
+
+.btn:active { transform: scale(0.96); }

@@ -1,0 +1,17 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Lab 11 - Web Components</title>
+  <script type="module" src="main.js"></script>
+<link rel="stylesheet" href="index.css">
+</head>
+<body>
+  <user-dashboard>
+    <user-card slot="card" name="Alonso" role="Profesor"></user-card>
+    <weather-time slot="weather"></weather-time>
+    <warning-badge slot="badge">Sesión por expirar</warning-badge>
+  </user-dashboard>
+</body>
+</html>

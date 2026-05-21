@@ -1,0 +1,65 @@
+:host {
+  --stripe: 20px;
+  --color: #ffd600;
+  --glow: rgb(100% 84% 0% / 30%);
+
+  position: relative;
+  display: block;
+  font-family: 'Orbitron', sans-serif;
+  font-weight: 900;
+  color: var(--color);
+  border-radius: 0.75rem;
+  overflow: hidden;
+}
+
+:host::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: repeating-linear-gradient(
+    -45deg,
+    var(--color)                    0,
+    var(--color)                    var(--stripe),
+    #0f0f0f                         var(--stripe),
+    #0f0f0f                         calc(var(--stripe) * 2)
+  );
+  z-index: 0;
+}
+
+:host::after {
+  content: '';
+  position: absolute;
+  inset: 5px;
+  background: #070710;
+  border-radius: 0.4rem;
+  z-index: 1;
+  transition: background 0.4s;
+}
+
+:host([pulsing])::after {
+  animation: screenPulse 5.4s ease-in-out infinite;
+}
+
+@keyframes screenPulse {
+  0%, 100% { background: #070710; box-shadow: none; }
+  50%       { background: #16120a; box-shadow: inset 0 0 50px var(--glow); }
+}
+
+.badge {
+  position: relative;
+  z-index: 2;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.75rem;
+  padding: 1rem 2rem;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  text-shadow: 0 0 10px var(--color), 0 0 28px rgba(255, 214, 0, 0.35);
+  font-size: 0.85rem;
+}
+
+.icon {
+  font-size: 1.2rem;
+  filter: drop-shadow(0 0 8px var(--color));
+}

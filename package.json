@@ -1,0 +1,18 @@
+{
+  "name": "lab11_multimedios",
+  "version": "1.0.0",
+  "description": "Lab 11 - Web Components Dashboard",
+  "type": "module",
+  "scripts": {
+    "dev": "servor src --reload --browse",
+    "deploy": "gh-pages -d src"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "packageManager": "pnpm@10.32.1",
+  "devDependencies": {
+    "gh-pages": "^6.3.0",
+    "servor": "^4.0.2"
+  }
+}

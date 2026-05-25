@@ -1,4 +1,4 @@
-# Lab 11 — Web Components Dashboard
+# Lab 12 — Te
 
 Dashboard interactivo construido con **Web Components nativos** (sin frameworks). Muestra una tarjeta de usuario, el clima en tiempo real y una insignia de advertencia reactiva, todo dentro de un diseño tipo dark-tech.
 
